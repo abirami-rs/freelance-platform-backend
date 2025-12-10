@@ -18,6 +18,10 @@
 *.zip
 *.tar.gz
 *.rar
+/src/main/resources/application.properties
+git rm --cached src/main/resources/application.properties
+git commit -m "Stop tracking application.properties"
+git push origin main
 
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
